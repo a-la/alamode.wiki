@@ -25,6 +25,10 @@ export default class Example {
 
 export { example2 as alias }
 ```
+```
+
+
+```
   </td>
   <td>
 
