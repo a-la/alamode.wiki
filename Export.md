@@ -27,7 +27,6 @@ export { example2 as alias }
 ```
 ```
 
-
 ```
   </td>
   <td>
